@@ -156,8 +156,8 @@ public class GamePanel extends JPanel {
 					break;
 				
 				case KeyEvent.VK_P:
-					//pause = 'P';
-					pause();
+					pause = 'P';
+					timer();
 					break;
 				}
 			}
@@ -182,7 +182,7 @@ public class GamePanel extends JPanel {
 //	}
 	
 	// Método que se encarga de iniciar o pausar el timer
-	/*public void timer() {
+	public void timer() {
 		if(timerStatus == true) {
 			timer.stop();
 			timerStatus = false;
@@ -191,21 +191,6 @@ public class GamePanel extends JPanel {
 			timer.start();
 			timerStatus = true;
 		}
-	}*/
-	
-	// Metodo para pausar
-	public boolean pause() {
-	    if (timer.isRunning()) {
-	        timer.stop();
-	        timerStatus = false;
-	        repaint(); 
-	        return true;
-	    } else {
-	        timer.start();
-	        timerStatus = true;
-	        repaint();
-	        return false;
-	    }
 	}
 	
 	// Método encargado de dibujar los elementos del juego
